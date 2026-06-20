@@ -1,0 +1,75 @@
+# Unidad 10: Glosario de Términos más Usuales
+
+Este glosario contiene las definiciones profesionales de los términos médicos, anatómicos e institucionales más habituales que un celador debe conocer para el desarrollo de su labor en las unidades de urgencias y emergencias.
+
+- **Alergia:** Estado de susceptibilidad específica y exagerada de un individuo ante la exposición a una sustancia externa (alérgeno).
+- **Alveolo:** Cada una de las pequeñas terminaciones de las ramificaciones bronquiales en los pulmones donde se produce el intercambio de gases.
+- **Amputación:** Separación o corte quirúrgico/traumático de una extremidad (superior o inferior) o parte de ella del resto del cuerpo.
+- **Antipirético:** Medicamento o sustancia que actúa descendiendo la temperatura corporal en estados febriles.
+- **Antisepsia:** Conjunto de procedimientos químicos y prácticas físicas destinadas a destruir los gérmenes patógenos en tejidos vivos para evitar una infección.
+- **Articulación:** Punto de unión física y funcional entre uno o más huesos, que permite el movimiento o la estabilidad del esqueleto.
+- **Asepsia:** Estado libre de microorganismos patógenos. Métodos aplicados para prevenir las infecciones mediante la esterilización y destrucción de gérmenes en instrumental, superficies y ambientes (área estéril).
+- **Asfixia:** Suspensión o dificultad grave de la función respiratoria que impide el intercambio adecuado de oxígeno y dióxido de carbono en los pulmones.
+- **Ataque Cardiaco (Infarto de Miocardio):** Enfermedad súbita producida por la interrupción o disminución severa del riego sanguíneo en una parte del músculo cardiaco.
+- **Bacterias:** Microorganismos unicelulares. Según su forma se clasifican en: cocos (forma redondeada), bacilos (alargados en forma de bastón) y espirilos (helicoidales o en espiral).
+- **Calambre:** Contracción muscular involuntaria, dolorosa y transitoria, localizada habitualmente en las extremidades.
+- **Capa Entérica:** Envoltura protectora que recubre a ciertos medicamentos orales (tabletas) para evitar que se disuelvan en el estómago, protegiendo la mucosa gástrica y asegurando su absorción en el intestino.
+- **Cianosis:** Coloración azulada o purpúrea de la piel y las mucosas debida a una concentración insuficiente de oxígeno en la sangre capilar.
+- **Citotóxico:** Sustancia química que posee un efecto tóxico directo sobre las células, impidiendo su crecimiento o provocando su destrucción (habitual en tratamientos oncológicos).
+- **Coágulo:** Masa semisólida formada por la acumulación de plaquetas y fibrina durante la coagulación de la sangre, cuya función es detener la hemorragia en un vaso lesionado.
+- **Cólico:** Dolor abdominal agudo y fluctuante (con periodos de intensidad y alivio) provocado por las contracciones espasmódicas de los órganos huecos del abdomen.
+- **Colirio (en algunos textos denominado Colorio):** Medicamento líquido preparado en forma de gotas para ser aplicado en la conjuntiva ocular.
+- **Compresa:** Trozo de gasa, lienzo o tela doblada que se aplica sobre una zona corporal con fines terapéuticos (absorción de líquidos, aplicación de frío/calor, compresión).
+- **Contracción:** Acortamiento o aumento de tensión de las fibras de un músculo como respuesta a un estímulo nervioso.
+- **Cuadriplejia (Tetraplejia):** Parálisis total o parcial que afecta a las cuatro extremidades (superiores e inferiores), causada por una lesión de la médula espinal a nivel de la columna cervical.
+- **Delirio:** Trastorno mental transitorio caracterizado por confusión severa, desorientación espacial, alucinaciones y expresión verbal incoherente.
+- **Diarrea:** Alteración del tránsito intestinal caracterizada por el aumento en el número, volumen y fluidez de las deposiciones.
+- **Edema:** Acumulación excesiva de líquido seroso en los espacios intercelulares del tejido subcutáneo, manifestado clínicamente como una hinchazón visible.
+- **Embolia:** Obstrucción brusca de un vaso sanguíneo (generalmente una arteria) causada por un cuerpo extraño arrastrado por la corriente circulatoria (puede ser un coágulo de sangre desprendido, una burbuja de aire o grasa).
+- **Epistaxis:** Hemorragia originada en las fosas nasales.
+- **Equimosis:** Extravasación de sangre en el interior de los tejidos subcutáneos que se manifiesta como una mancha de color violáceo en la piel (comúnmente llamado moratón o cardenal).
+- **Eritema:** Enrojecimiento difuso o localizado de la piel producido por la congestión de los vasos capilares, que desaparece momentáneamente al ejercer presión con el dedo.
+- **Esfínter:** Músculo en forma de anillo que rodea y tiene la función de abrir o cerrar un orificio natural del cuerpo (ejemplo: esfínter anal u uretral).
+- **Estéril:** Objeto, superficie o sustancia que se encuentra completamente libre de microorganismos vivos, esporas y virus.
+- **Esternón:** Hueso plano e impar situado en la parte media y anterior del tórax, articulado lateralmente con las clavículas y las primeras costillas.
+- **Estímulo:** Agente físico, químico o mecánico capaz de desencadenar una reacción o respuesta en un receptor sensorial o en una fibra muscular.
+- **Estrangulamiento:** Constricción mecánica externa del cuello que comprime las vías respiratorias y los vasos sanguíneos, interrumpiendo la respiración y el flujo de sangre al cerebro.
+- **Estupor:** Estado de inconsciencia parcial en el que el paciente permanece inmóvil y sin responder, reaccionando únicamente ante estímulos dolorosos intensos o repetidos.
+- **Férula:** Dispositivo rígido o flexible fabricado con yeso, madera o plástico que se aplica externamente para inmovilizar fragmentos óseos fracturados o articulaciones lesionadas.
+- **Fiebre:** Elevación de la temperatura corporal interna por encima de los límites normales (habitualmente superior a los 37º o 37.5ºC en axila) como respuesta biológica del organismo.
+- **Flictena:** Lesión cutánea sobreelevada que contiene líquido seroso en su interior (comúnmente llamada ampolla).
+- **Germicida:** Sustancia química o agente físico capaz de destruir microorganismos patógenos (bacterias, hongos, virus).
+- **Hematoma:** Acumulación de sangre localizada en un espacio anatómico o en el espesor de un tejido, provocada por la rotura de vasos sanguíneos.
+- **Hemólisis:** Proceso de desintegración o destrucción de los glóbulos rojos (eritrocitos), con la consiguiente liberación de hemoglobina al plasma.
+- **Hemostasia:** Conjunto de mecanismos biológicos (espontáneos) o procedimientos quirúrgicos (artificiales) destinados a detener una hemorragia.
+- **Incisión:** Corte o sección realizado quirúrgicamente en los tejidos corporales mediante un bisturí.
+- **Infección:** Colonización y multiplicación de un microorganismo patógeno (bacteria, virus, hongo, parásito) en el interior o en los tejidos de un organismo huésped.
+- **Inflamación:** Reacción biológica localizada de los tejidos vivos ante una agresión física, química o infecciosa, caracterizada por calor, rubor (enrojecimiento), tumor (hinchazón) y dolor.
+- **Inmunidad:** Capacidad que posee el organismo para reconocer sustancias extrañas (antígenos) y activar mecanismos de defensa para neutralizarlas y destruirlas.
+- **Letargo:** Estado de somnolencia profunda y prolongada en el que el paciente presenta una inactividad física y mental, aunque conserva la lucidez intelectual al ser despertado.
+- **Ligamento:** Banda de tejido conjuntivo fibroso y resistente que une los huesos entre sí en el seno de una articulación.
+- **Midriasis:** Dilatación anormal o fisiológica de la pupila del ojo.
+- **Miosis:** Contracción anormal o fisiológica de la pupila del ojo.
+- **Muñón:** Porción residual de un miembro corporal que queda después de haber sido sometido a una amputación.
+- **Náuseas:** Sensación desagradable de malestar en el estómago que precede al vómito.
+- **Necrosis:** Muerte patológica de un conjunto de células o de un tejido corporal debido a la falta prolongada de irrigación sanguínea o a una agresión física/química severa.
+- **Neurotoxina:** Sustancia tóxica que posee un efecto destructivo o nocivo específico sobre el tejido del sistema nervioso.
+- **Occipucio:** Región posterior e inferior de la cabeza, correspondiente al hueso occipital.
+- **Omóplato (Escápula):** Hueso plano, par y de forma triangular situado en la parte superior y posterior del tórax.
+- **Parálisis:** Pérdida total o parcial de la capacidad de movimiento voluntario y/o de la sensibilidad en una o varias partes del cuerpo.
+- **Paraplejia:** Parálisis que afecta a la mitad inferior del cuerpo (ambas extremidades inferiores), originada habitualmente por una lesión de la médula espinal a nivel de la columna dorsal o lumbar.
+- **Peritonitis:** Inflamación aguda o crónica del peritoneo (membrana serosa que recubre la cavidad abdominal y las vísceras).
+- **Petequia:** Pequeña mancha hemorrágica puntiforme (de color rojo o violáceo) en la piel o mucosas que no desaparece al ejercer presión.
+- **Plaquetas (Trombocitos):** Fragmentos celulares presentes en la sangre que intervienen de forma directa en el proceso de coagulación y hemostasia.
+- **Prurito:** Sensación cutánea incómoda que provoca la necesidad biológica de rascarse (comúnmente llamada picazón o comezón).
+- **Reservorio:** Organismo, persona, animal o medio inanimado en cuyo interior vive y se multiplica un agente infeccioso, siendo fuente de contagio para otros.
+- **Tétanos:** Enfermedad infecciosa aguda y grave provocada por las toxinas de la bacteria *Clostridium tetani*, caracterizada por espasmos musculares tónicos y persistentes.
+- **Toxina:** Sustancia tóxica de origen orgánico (producida por bacterias, plantas o animales) que actúa como antígeno en el cuerpo humano.
+- **Toxoide:** Toxina bacteriana modificada mediante calor o procesos químicos que ha perdido su toxicidad pero conserva la capacidad de estimular la producción de anticuerpos (base de vacunas).
+- **Tráquea:** Conducto cartilaginoso y membranoso del aparato respiratorio que comunica la laringe con los bronquios, situado en la parte anterior del cuello.
+- **Úvula:** Pequeña masa carnosa que cuelga del borde libre del velo del paladar, por encima de la raíz de la lengua (comúnmente llamada campanilla).
+- **Vacuna:** Suspensión de microorganismos atenuados, inactivos o partes de ellos que, al ser administrada, induce inmunidad activa específica contra una enfermedad infecciosa.
+- **Vector:** Organismo vivo (generalmente un insecto o artrópodo) que transporta un agente infeccioso desde un reservorio hasta un huésped susceptible.
+- **Virulencia:** Grado de patogenicidad de un microorganismo, es decir, su capacidad relativa para provocar daño o enfermedad en el huésped.
+- **Zoonosis:** Enfermedades infecciosas transmisibles de forma natural desde los animales vertebrados a los seres humanos.
+- **Zumbido (Acúfeno):** Sensación auditiva subjetiva de pitido o ruido persistente que no corresponde a ningún estímulo sonoro externo.
